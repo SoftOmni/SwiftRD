@@ -7,7 +7,7 @@
     <File Path="src/dotnet/Plugin.props" />
     <File Path="src/rider/main/resources/META-INF/plugin.xml" />
   </Folder>
-  <Project Path="src/dotnet/SoftOmni.SwiftRd.Swift.Tests/SoftOmni.SwiftRd.Tests.csproj" />
-  <Project Path="src/dotnet/SoftOmni.SwiftRd.Swift/SoftOmni.SwiftRd.csproj" />
-  <Project Path="src/dotnet/SoftOmni.SwiftRd.Swift/SoftOmni.SwiftRd.Rider.csproj" />
+  <Project Path="src/dotnet/SoftOmni.SwiftRd.Tests/SoftOmni.SwiftRd.Tests.csproj" />
+  <Project Path="src/dotnet/SoftOmni.SwiftRd/SoftOmni.SwiftRd.csproj" />
+  <Project Path="src/dotnet/SoftOmni.SwiftRd/SoftOmni.SwiftRd.Rider.csproj" />
 </Solution>
