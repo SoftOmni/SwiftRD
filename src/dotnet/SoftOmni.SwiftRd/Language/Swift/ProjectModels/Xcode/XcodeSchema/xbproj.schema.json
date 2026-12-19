@@ -1,0 +1,77 @@
+{
+  "type": "object",
+  "properties": {
+    "project": {
+      "type": "object",
+      "properties": {
+        "files": {
+          
+        },
+        "products-group": {
+          
+        },
+        "targets": {
+          
+        },
+        "packages": {
+          
+        },
+        "imported-products": {
+          
+        },
+        "configurations": {
+          
+        },
+        "default-configuration": {
+          
+        },
+        "build-settings": {
+          
+        },
+        "build-indepedent-targets-in-parallel": {
+        
+        },
+        "localizations": {
+          
+        },
+        "required-capabilities": {
+          
+        },
+        "organization": {
+          
+        },
+        "class-prefix": {
+          
+        },
+        "last-upgrade": {
+          
+        },
+        "last-swift-update": {
+          
+        },
+        "last-swift-migration": {
+          
+        },
+        "id": {
+          
+        },
+        "root-group-debug-id": {
+          
+        },
+        "configuration-list-debug-id": {
+          
+        }
+      }
+    }
+  },
+  "additionalProperties": false,
+  "required": ["project"],
+  "description": "Xcode JSON Project Model",
+  "definitions": {
+    "id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    ""
+  }
+}

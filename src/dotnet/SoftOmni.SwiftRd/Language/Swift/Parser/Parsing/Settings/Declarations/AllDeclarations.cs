@@ -1,0 +1,9 @@
+namespace SoftOmni.SwiftRd.Language.Swift.Parser.Parsing.Settings.Declarations;
+
+public enum MismatchedAttributeAndDeclarationModifiers
+{
+    AllowInfiniteMingledAttributesAndDeclarationModifiers,
+    AllowSingleMingledAttributesAndDeclarationModifiersIfNoEarlyDuplicates,
+    AllowSingleMingledAttributesAndDeclarationModifiersDeclarationModifiersAndTwoFlankingAttributeGroupsUnlessNoContradictionAllowInfinite,
+    AllowSingleMingledAttributesAndDeclarationModifiersDeclarationModifiersAndTwoFlankingAttributeGroupsUnlessNoContradictionStopDeclarationParsing
+}
