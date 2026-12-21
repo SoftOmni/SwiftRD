@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using SoftOmni.SwiftRd.Language.Swift.Parser.Parsing.Settings.Braces;
 using SoftOmni.SwiftRd.Language.Swift.Parser.Parsing.Settings.Types;
 
@@ -24,6 +25,8 @@ public readonly struct GenericClauses
     public MaximumElementLimit MaximumWhereClausesBeforeParsingStopsForGenericClauseLimit { get; }
 
     public TypeIdentifiers LocalTypeIdentifierSettings { get; }
+    
+    #region AllowedAndMultipleTypes
 
     public Type[] AllowedTypesBeforeColonAsParameter { get; }
 
@@ -42,11 +45,40 @@ public readonly struct GenericClauses
     public bool AllowArrayTypesAsParametersBeforeColon { get; }
 
     public bool MultipleTypesTreatedAsSeparateTerms { get; }
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindBeforeOperatorInArgumentLimitForTerm { get; }
     
-    public MaximumElementLimit MaximumAmountOfTypesBeforeOperatorInArgumentLimit { get; }
+    public MaximumElementLimit MaximumAmountOfTypesBeforeOperatorInArgumentLimitForTerm { get; }
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindBeforeOperatorInArgumentLimitGlobally { get; }
     
-    public MaximumElementLimit MaximumAmountOfTypesBeforeOperatorInParameterLimit { get; }
+    public MaximumElementLimit MaximumAmountOfTypesBeforeOperatorInArgumentLimitGlobally { get; }
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindBeforeOperatorInParameterLimitForTerm { get; }
     
-    public MaximumElementLimit
+    public MaximumElementLimit MaximumAmountOfTypesBeforeOperatorInParameterLimitForTerm { get; }
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindBeforeOperatorInParameterLimitGlobally { get; }
+    
+    public MaximumElementLimit MaximumAmountOfTypesBeforeOperatorInParameterLimitGlobally { get; }
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindAfterOperatorInArgumentLimitForTerm { get; }
+
+    public MaximumElementLimit MaximumAmountOfTypesAfterOperatorInArgumentLimitForTerm { get; }
+    
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindAfterOperatorInArgumentLimitGlobally { get; }
+
+    public MaximumElementLimit MaximumAmountOfTypesAfterOperatorInArgumentLimitGlobally { get; }
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindAfterOperatorInParameterLimitForTerm { get; }
+
+    public MaximumElementLimit MaximumAmountOfTypesAfterOperatorInParameterLimitForTerm { get; }
+    
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindAfterOperatorInParameterLimitGlobally { get; }
+
+    public MaximumElementLimit MaximumAmountOfTypesAfterOperatorInParameterLimitGlobally { get; }
+    
+    #endregion
+    
 
 }
