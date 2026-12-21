@@ -80,5 +80,84 @@ public readonly struct GenericClauses
     
     #endregion
     
+    #region JavaExtendsAndImplements
+    
+    #region JavaExtends
+    
+    public bool TreatExtendsIdentifierAsOperatorWhenPossible { get; } // Because of Java extends
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindBeforeOperatorInArgumentLimitForTermForJavaExtends { get; }
+
+    public MaximumElementLimit MaximumAmountOfTypesBeforeOperatorInArgumentLimitForTermForJavaExtends { get; }
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindBeforeOperatorInArgumentLimitGloballyForJavaExtends { get; }
+
+    public MaximumElementLimit MaximumAmountOfTypesBeforeOperatorInArgumentLimitGloballyForJavaExtends { get; }
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindBeforeOperatorInParameterLimitForTermForJavaExtends { get; }
+
+    public MaximumElementLimit MaximumAmountOfTypesBeforeOperatorInParameterLimitForTermForJavaExtends { get; }
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindBeforeOperatorInParameterLimitGloballyForJavaExtends { get; }
+
+    public MaximumElementLimit MaximumAmountOfTypesBeforeOperatorInParameterLimitGloballyForJavaExtends { get; }
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindAfterOperatorInArgumentLimitForTermForJavaExtends { get; }
+
+    public MaximumElementLimit MaximumAmountOfTypesAfterOperatorInArgumentLimitForTermForJavaExtends { get; }
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindAfterOperatorInArgumentLimitGloballyForJavaExtends { get; }
+
+    public MaximumElementLimit MaximumAmountOfTypesAfterOperatorInArgumentLimitGloballyForJavaExtends { get; }
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindAfterOperatorInParameterLimitForTermForJavaExtends { get; }
+
+    public MaximumElementLimit MaximumAmountOfTypesAfterOperatorInParameterLimitForTermForJavaExtends { get; }
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindAfterOperatorInParameterLimitGloballyForJavaExtends { get; }
+
+    public MaximumElementLimit MaximumAmountOfTypesAfterOperatorInParameterLimitGloballyForJavaExtends { get; }
+    
+    #endregion
+    
+    #region JavaImplements
+    
+    public bool TreatImplementsIdentifierAsOperatorWhenPossible { get; } // Because of Java extends
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindBeforeOperatorInArgumentLimitForTermForJavaImplements { get; }
+
+    public MaximumElementLimit MaximumAmountOfTypesBeforeOperatorInArgumentLimitForTermForJavaImplements { get; }
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindBeforeOperatorInArgumentLimitGloballyForJavaImplements { get; }
+
+    public MaximumElementLimit MaximumAmountOfTypesBeforeOperatorInArgumentLimitGloballyForJavaImplements { get; }
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindBeforeOperatorInParameterLimitForTermForJavaImplements { get; }
+
+    public MaximumElementLimit MaximumAmountOfTypesBeforeOperatorInParameterLimitForTermForJavaImplements { get; }
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindBeforeOperatorInParameterLimitGloballyForJavaImplements { get; }
+
+    public MaximumElementLimit MaximumAmountOfTypesBeforeOperatorInParameterLimitGloballyForJavaImplements { get; }
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindAfterOperatorInArgumentLimitForTermForJavaImplements { get; }
+
+    public MaximumElementLimit MaximumAmountOfTypesAfterOperatorInArgumentLimitForTermForJavaImplements { get; }
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindAfterOperatorInArgumentLimitGloballyForJavaImplements { get; }
+
+    public MaximumElementLimit MaximumAmountOfTypesAfterOperatorInArgumentLimitGloballyForJavaImplements { get; }
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindAfterOperatorInParameterLimitForTermForJavaImplements { get; }
+
+    public MaximumElementLimit MaximumAmountOfTypesAfterOperatorInParameterLimitForTermForJavaImplements { get; }
+
+    public Dictionary<Type, MaximumElementLimit> MaximumAmountOfTypesOfKindAfterOperatorInParameterLimitGloballyForJavaImplements { get; }
+
+    public MaximumElementLimit MaximumAmountOfTypesAfterOperatorInParameterLimitGloballyForJavaImplements { get; }
+
+    #endregion
+    
+    #endregion
 
 }
